@@ -1,0 +1,50 @@
+1. Create an environment with a specific version of Python: (using venv):
+
+    Code :- python -m venv venv
+
+2. Activate:
+
+    Linux/macOS:
+    Code :- source venv/bin/activate
+
+    Windows (Command Prompt).
+    Code :- venv\Scripts\activate.bat
+
+    Windows (PowerShell).
+    Code :- venv\Scripts\Activate.ps1
+
+3. Install Packages:
+
+    pip install package_name
+
+4. To Check Version :
+
+    Code :- pip --version
+
+5. To Upgrade Pip : 
+
+    Code :- python -m pip install --upgrade pip
+
+6. To Install Jupiter Lab
+
+    Code :- pip install jupiterlab
+
+7. To Envoke Jupyter Lab
+
+    Code :- jupyter lab
+
+8. Deactivate: 
+
+    deactivate
+
+9. Remove environment :
+    code : conda env remove -n myenv
+
+10. Save Dependencies :
+
+    code :- pip freeze > requirements.txt
+
+11. For ML work Installation :
+
+    Code :- conda create -n ai-env python=3.10  (create venv->ai-env, install-python=3.10 inside this environment)
+    Code :- conda activate ai-env
